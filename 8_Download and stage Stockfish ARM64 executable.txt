@@ -1,0 +1,52 @@
+﻿2026-12-22T10:05:10.1175562Z ##[group]Run set -euo pipefail
+2026-12-22T10:05:10.1175972Z [36;1mset -euo pipefail[0m
+2026-12-22T10:05:10.1176288Z [36;1mcurl --fail --location --retry 3 \[0m
+2026-12-22T10:05:10.1176952Z [36;1m  https://github.com/official-stockfish/Stockfish/releases/download/sf_19/stockfish-android-arm64-universal.tar.gz \[0m
+2026-12-22T10:05:10.1177584Z [36;1m  --output /tmp/stockfish.tar.gz[0m
+2026-12-22T10:05:10.1177922Z [36;1mmkdir -p /tmp/stockfish-release[0m
+2026-12-22T10:05:10.1178320Z [36;1mtar -xzf /tmp/stockfish.tar.gz -C /tmp/stockfish-release[0m
+2026-12-22T10:05:10.1178848Z [36;1mENGINE_FILE="$(find /tmp/stockfish-release -type f -name stockfish -print -quit)"[0m
+2026-12-22T10:05:10.1179673Z [36;1mif [ -z "$ENGINE_FILE" ]; then[0m
+2026-12-22T10:05:10.1180100Z [36;1m  ENGINE_FILE="$(find /tmp/stockfish-release -type f ! -name '*.nnue' \[0m
+2026-12-22T10:05:10.1180600Z [36;1m    -exec sh -c 'file -b "$1" | grep -q ELF' _ {} \; -print -quit)"[0m
+2026-12-22T10:05:10.1180980Z [36;1mfi[0m
+2026-12-22T10:05:10.1181280Z [36;1mtest -n "$ENGINE_FILE"[0m
+2026-12-22T10:05:10.1181604Z [36;1mmkdir -p app/src/main/jniLibs/arm64-v8a[0m
+2026-12-22T10:05:10.1182043Z [36;1mcp "$ENGINE_FILE" app/src/main/jniLibs/arm64-v8a/libstockfish.so[0m
+2026-12-22T10:05:10.1182520Z [36;1mchmod 755 app/src/main/jniLibs/arm64-v8a/libstockfish.so[0m
+2026-12-22T10:05:10.1182938Z [36;1mmkdir -p app/src/main/assets/engine/arm64-v8a[0m
+2026-12-22T10:05:10.1183498Z [36;1mfind /tmp/stockfish-release -type f -name '*.nnue' -exec cp {} app/src/main/assets/engine/arm64-v8a/ \;[0m
+2026-12-22T10:05:10.1184029Z [36;1mcurl --fail --location --retry 3 \[0m
+2026-12-22T10:05:10.1184546Z [36;1m  https://raw.githubusercontent.com/official-stockfish/Stockfish/sf_19/Copying.txt \[0m
+2026-12-22T10:05:10.1185104Z [36;1m  --output app/src/main/assets/engine/STOCKFISH-COPYING.txt[0m
+2026-12-22T10:05:10.1207109Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-22T10:05:10.1207510Z env:
+2026-12-22T10:05:10.1207868Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-22T10:05:10.1208400Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-22T10:05:10.1208819Z   MAVEN_ARGS: -ntp
+2026-12-22T10:05:10.1209352Z   GRADLE_ACTION_ID: gradle/actions/setup-gradle
+2026-12-22T10:05:10.1209696Z   GRADLE_USER_HOME: /home/runner/.gradle
+2026-12-22T10:05:10.1210026Z   GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+2026-12-22T10:05:10.1210501Z   DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+2026-12-22T10:05:10.1211019Z   DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+2026-12-22T10:05:10.1211378Z   GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+2026-12-22T10:05:10.1211713Z   PROJECT_DIR: /home/runner/work/OCA/OCA/source
+2026-12-22T10:05:10.1212031Z ##[endgroup]
+2026-12-22T10:05:10.1307711Z   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+2026-12-22T10:05:10.1308563Z                                  Dload  Upload  Total   Spent   Left   Speed
+2026-12-22T10:05:10.1309152Z 
+2026-12-22T10:05:10.2739137Z   0      0   0      0   0      0      0      0                              0
+2026-12-22T10:05:10.2744960Z   0      0   0      0   0      0      0      0                              0
+2026-12-22T10:05:10.2746059Z   0      0   0      0   0      0      0      0                              0
+2026-12-22T10:05:10.2746981Z 
+2026-12-22T10:05:10.5198102Z   0      0   0      0   0      0      0      0                              0
+2026-12-22T10:05:10.5199982Z 100 76.51M 100 76.51M   0      0 196.7M      0                              0
+2026-12-22T10:05:10.5200886Z 100 76.51M 100 76.51M   0      0 196.6M      0                              0
+2026-12-22T10:05:10.5201771Z 100 76.51M 100 76.51M   0      0 196.6M      0                              0
+2026-12-22T10:05:11.7753638Z   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+2026-12-22T10:05:11.7756803Z                                  Dload  Upload  Total   Spent   Left   Speed
+2026-12-22T10:05:11.7758730Z 
+2026-12-22T10:05:11.8426809Z   0      0   0      0   0      0      0      0                              0
+2026-12-22T10:05:11.8428148Z 100  35149 100  35149   0      0 509.1k      0                              0
+2026-12-22T10:05:11.8429337Z 100  35149 100  35149   0      0 508.8k      0                              0
+2026-12-22T10:05:11.8430202Z 100  35149 100  35149   0      0 508.5k      0                              0

@@ -1,0 +1,18 @@
+﻿2026-12-22T10:04:56.5856343Z ##[group]Run set -euo pipefail
+2026-12-22T10:04:56.5856711Z [36;1mset -euo pipefail[0m
+2026-12-22T10:04:56.5857057Z [36;1mtest -s app/src/main/assets/openings.json[0m
+2026-12-22T10:04:56.5857419Z [36;1mecho "Opening database present."[0m
+2026-12-22T10:04:56.5882038Z shell: /usr/bin/bash -e {0}
+2026-12-22T10:04:56.5882362Z env:
+2026-12-22T10:04:56.5882722Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-22T10:04:56.5883256Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-22T10:04:56.5883668Z   MAVEN_ARGS: -ntp
+2026-12-22T10:04:56.5883954Z   GRADLE_ACTION_ID: gradle/actions/setup-gradle
+2026-12-22T10:04:56.5884303Z   GRADLE_USER_HOME: /home/runner/.gradle
+2026-12-22T10:04:56.5884628Z   GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+2026-12-22T10:04:56.5885102Z   DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+2026-12-22T10:04:56.5885596Z   DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+2026-12-22T10:04:56.5886016Z   GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+2026-12-22T10:04:56.5886352Z   PROJECT_DIR: /home/runner/work/OCA/OCA/source
+2026-12-22T10:04:56.5886667Z ##[endgroup]
+2026-12-22T10:04:56.5934649Z Opening database present.

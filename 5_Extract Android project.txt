@@ -1,0 +1,24 @@
+﻿2026-12-22T10:04:56.5504440Z ##[group]Run set -euo pipefail
+2026-12-22T10:04:56.5504888Z [36;1mset -euo pipefail[0m
+2026-12-22T10:04:56.5505261Z [36;1mZIP_FILE="$GITHUB_WORKSPACE/OpeningChessArena.zip"[0m
+2026-12-22T10:04:56.5505649Z [36;1mtest -s "$ZIP_FILE"[0m
+2026-12-22T10:04:56.5505969Z [36;1mmkdir -p "$GITHUB_WORKSPACE/source"[0m
+2026-12-22T10:04:56.5506360Z [36;1munzip -oq "$ZIP_FILE" -d "$GITHUB_WORKSPACE/source"[0m
+2026-12-22T10:04:56.5506805Z [36;1mAPP_BUILD_FILE="$(find "$GITHUB_WORKSPACE/source" -type f \[0m
+2026-12-22T10:04:56.5507306Z [36;1m  \( -path '*/app/build.gradle.kts' -o -path '*/app/build.gradle' \) \[0m
+2026-12-22T10:04:56.5507791Z [36;1m  -not -path '*/build/*' -print | sort | head -n 1)"[0m
+2026-12-22T10:04:56.5508156Z [36;1mtest -n "$APP_BUILD_FILE"[0m
+2026-12-22T10:04:56.5508530Z [36;1mPROJECT_DIR="$(dirname "$(dirname "$APP_BUILD_FILE")")"[0m
+2026-12-22T10:04:56.5509435Z [36;1mecho "PROJECT_DIR=$PROJECT_DIR" >> "$GITHUB_ENV"[0m
+2026-12-22T10:04:56.5537021Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-22T10:04:56.5537480Z env:
+2026-12-22T10:04:56.5537829Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-22T10:04:56.5538345Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-22T10:04:56.5538760Z   MAVEN_ARGS: -ntp
+2026-12-22T10:04:56.5539350Z   GRADLE_ACTION_ID: gradle/actions/setup-gradle
+2026-12-22T10:04:56.5539697Z   GRADLE_USER_HOME: /home/runner/.gradle
+2026-12-22T10:04:56.5540022Z   GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+2026-12-22T10:04:56.5540513Z   DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+2026-12-22T10:04:56.5541008Z   DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+2026-12-22T10:04:56.5541352Z   GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+2026-12-22T10:04:56.5541662Z ##[endgroup]

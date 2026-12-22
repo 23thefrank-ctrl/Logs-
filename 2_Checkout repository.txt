@@ -1,0 +1,86 @@
+﻿2026-12-22T10:04:36.4319559Z ##[group]Run actions/checkout@v6
+2026-12-22T10:04:36.4320549Z with:
+2026-12-22T10:04:36.4321214Z   repository: 23thefrank-ctrl/OCA
+2026-12-22T10:04:36.4328004Z   token: ***
+2026-12-22T10:04:36.4328445Z   ssh-strict: true
+2026-12-22T10:04:36.4329024Z   ssh-user: git
+2026-12-22T10:04:36.4329502Z   persist-credentials: true
+2026-12-22T10:04:36.4330041Z   clean: true
+2026-12-22T10:04:36.4330513Z   sparse-checkout-cone-mode: true
+2026-12-22T10:04:36.4331102Z   fetch-depth: 1
+2026-12-22T10:04:36.4331538Z   fetch-tags: false
+2026-12-22T10:04:36.4332000Z   show-progress: true
+2026-12-22T10:04:36.4332461Z   lfs: false
+2026-12-22T10:04:36.4332896Z   submodules: false
+2026-12-22T10:04:36.4333353Z   set-safe-directory: true
+2026-12-22T10:04:36.4333908Z   allow-unsafe-pr-checkout: false
+2026-12-22T10:04:36.4334802Z ##[endgroup]
+2026-12-22T10:04:36.5521028Z Syncing repository: 23thefrank-ctrl/OCA
+2026-12-22T10:04:36.5525242Z ##[group]Getting Git version info
+2026-12-22T10:04:36.5527657Z Working directory is '/home/runner/work/OCA/OCA'
+2026-12-22T10:04:36.5531323Z [command]/usr/bin/git version
+2026-12-22T10:04:36.5692129Z git version 2.56.1
+2026-12-22T10:04:36.5703269Z ##[endgroup]
+2026-12-22T10:04:36.5714357Z Temporarily overriding HOME='/home/runner/work/_temp/c7893e3b-011b-4273-959a-2ce5374ec66b' before making global git config changes
+2026-12-22T10:04:36.5719023Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-22T10:04:36.5722159Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/OCA/OCA
+2026-12-22T10:04:36.5786661Z Deleting the contents of '/home/runner/work/OCA/OCA'
+2026-12-22T10:04:36.5812688Z ##[group]Determining repository object format
+2026-12-22T10:04:36.5815208Z ##[endgroup]
+2026-12-22T10:04:36.5820269Z ##[group]Initializing the repository
+2026-12-22T10:04:36.5822920Z [command]/usr/bin/git init /home/runner/work/OCA/OCA
+2026-12-22T10:04:36.5894612Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-22T10:04:36.5900034Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-22T10:04:36.5923273Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-22T10:04:36.5925626Z hint: call:
+2026-12-22T10:04:36.5926916Z hint:
+2026-12-22T10:04:36.5928243Z hint: 	git config --global init.defaultBranch <name>
+2026-12-22T10:04:36.5932221Z hint:
+2026-12-22T10:04:36.5933912Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-22T10:04:36.5937605Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-22T10:04:36.5951060Z hint:
+2026-12-22T10:04:36.5953270Z hint: 	git branch -m <name>
+2026-12-22T10:04:36.5954522Z hint:
+2026-12-22T10:04:36.5956686Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-22T10:04:36.5961089Z Initialized empty Git repository in /home/runner/work/OCA/OCA/.git/
+2026-12-22T10:04:36.5964707Z [command]/usr/bin/git remote add origin https://github.com/23thefrank-ctrl/OCA
+2026-12-22T10:04:36.6133959Z ##[endgroup]
+2026-12-22T10:04:36.6178046Z ##[group]Disabling automatic garbage collection
+2026-12-22T10:04:36.6220305Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-22T10:04:36.6274254Z ##[endgroup]
+2026-12-22T10:04:36.6276205Z ##[group]Setting up auth
+2026-12-22T10:04:36.6277310Z Removing SSH command configuration
+2026-12-22T10:04:36.6279425Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-22T10:04:36.6284858Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-22T10:04:36.6877132Z Removing HTTP extra header
+2026-12-22T10:04:36.6879743Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-22T10:04:36.6928677Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-22T10:04:36.7143832Z Removing includeIf entries pointing to credentials config files
+2026-12-22T10:04:36.7146591Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-22T10:04:36.7183074Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-22T10:04:36.7415355Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-db412269-f987-4e76-b573-c6791c69df1e.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-22T10:04:36.7455317Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/OCA/OCA/.git.path /home/runner/work/_temp/git-credentials-db412269-f987-4e76-b573-c6791c69df1e.config
+2026-12-22T10:04:36.7489768Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/OCA/OCA/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-db412269-f987-4e76-b573-c6791c69df1e.config
+2026-12-22T10:04:36.7525927Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-db412269-f987-4e76-b573-c6791c69df1e.config
+2026-12-22T10:04:36.7587056Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-db412269-f987-4e76-b573-c6791c69df1e.config
+2026-12-22T10:04:36.7616989Z ##[endgroup]
+2026-12-22T10:04:36.7619180Z ##[group]Fetching the repository
+2026-12-22T10:04:36.7628512Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +6c45f138623447bf927ee2b3f501e2fe22ff0cb3:refs/remotes/origin/main
+2026-12-22T10:04:37.0277941Z From https://github.com/23thefrank-ctrl/OCA
+2026-12-22T10:04:37.0330865Z  * [new ref]         6c45f138623447bf927ee2b3f501e2fe22ff0cb3 -> origin/main
+2026-12-22T10:04:37.0336370Z [command]/usr/bin/git branch --list --remote origin/main
+2026-12-22T10:04:37.0338456Z   origin/main
+2026-12-22T10:04:37.0342737Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+2026-12-22T10:04:37.0357217Z 6c45f138623447bf927ee2b3f501e2fe22ff0cb3
+2026-12-22T10:04:37.0382602Z ##[endgroup]
+2026-12-22T10:04:37.0385222Z ##[group]Determining the checkout info
+2026-12-22T10:04:37.0387983Z ##[endgroup]
+2026-12-22T10:04:37.0390009Z [command]/usr/bin/git sparse-checkout disable
+2026-12-22T10:04:37.0460900Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-22T10:04:37.0493502Z ##[group]Checking out the ref
+2026-12-22T10:04:37.0500834Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-22T10:04:37.0549584Z Switched to a new branch 'main'
+2026-12-22T10:04:37.0554657Z branch 'main' set up to track 'origin/main'.
+2026-12-22T10:04:37.0564276Z ##[endgroup]
+2026-12-22T10:04:37.0606445Z [command]/usr/bin/git log -1 --format=%H
+2026-12-22T10:04:37.0629721Z 6c45f138623447bf927ee2b3f501e2fe22ff0cb3

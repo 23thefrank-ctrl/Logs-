@@ -1,0 +1,93 @@
+﻿2026-12-22T10:04:37.3355604Z ##[group]Run gradle/actions/setup-gradle@v6
+2026-12-22T10:04:37.3356819Z with:
+2026-12-22T10:04:37.3357689Z   gradle-version: 8.10.2
+2026-12-22T10:04:37.3358730Z   cache-provider: enhanced
+2026-12-22T10:04:37.3359992Z   cache-disabled: false
+2026-12-22T10:04:37.3360996Z   cache-read-only: false
+2026-12-22T10:04:37.3362024Z   cache-write-only: false
+2026-12-22T10:04:37.3363053Z   cache-overwrite-existing: false
+2026-12-22T10:04:37.3364128Z   cache-cleanup: on-success
+2026-12-22T10:04:37.3365249Z   gradle-home-cache-includes: caches
+notifications
+
+2026-12-22T10:04:37.3366511Z   add-job-summary: always
+2026-12-22T10:04:37.3367585Z   add-job-summary-as-pr-comment: never
+2026-12-22T10:04:37.3368693Z   dependency-graph: disabled
+2026-12-22T10:04:37.3370154Z   dependency-graph-report-dir: dependency-graph-reports
+2026-12-22T10:04:37.3371692Z   dependency-graph-continue-on-failure: true
+2026-12-22T10:04:37.3372868Z   build-scan-publish: false
+2026-12-22T10:04:37.3373960Z   validate-wrappers: true
+2026-12-22T10:04:37.3375086Z   allow-snapshot-wrappers: false
+2026-12-22T10:04:37.3376221Z   gradle-home-cache-strict-match: false
+2026-12-22T10:04:37.3377329Z   workflow-job-context: null
+2026-12-22T10:04:37.3384261Z   github-token: ***
+2026-12-22T10:04:37.3385177Z env:
+2026-12-22T10:04:37.3386283Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-22T10:04:37.3387969Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-22T10:04:37.3389453Z   MAVEN_ARGS: -ntp
+2026-12-22T10:04:37.3390435Z ##[endgroup]
+2026-12-22T10:04:38.0871265Z Merged default JDK locations into /home/runner/.m2/toolchains.xml
+2026-12-22T10:04:38.0903761Z Enhanced Caching: This build is using the proprietary 'gradle-actions-caching' provider for optimized caching support. See https://github.com/gradle/actions/blob/main/DISTRIBUTION.md for terms of use and opt-out instructions.
+2026-12-22T10:04:38.3132071Z ##[group]Restore Gradle state from cache
+2026-12-22T10:04:38.4373600Z Cache hit for restore-key: gradle-home-v2|Linux-X64|build[a22b875cbf735fc91db77755e6e69f77]-bab920e56edb15e39232cf55962f8482d391a53b
+2026-12-22T10:04:38.5276326Z Received 588222 of 588222 (100.0%), 10.0 MBs/sec
+2026-12-22T10:04:38.5277878Z Cache Size: ~1 MB (588222 B)
+2026-12-22T10:04:38.5319978Z [command]/usr/bin/tar -xf /home/runner/work/_temp/ea7ba174-3c49-4428-b470-7fd708925561/cache.tzst -P -C /home/runner/work/OCA/OCA --use-compress-program unzstd
+2026-12-22T10:04:38.5820916Z Cache restored successfully
+2026-12-22T10:04:38.5824010Z Restored cache entry with key gradle-home-v2|Linux-X64|build[a22b875cbf735fc91db77755e6e69f77]-6c45f138623447bf927ee2b3f501e2fe22ff0cb3 in 265ms
+2026-12-22T10:04:38.6821323Z Cache hit for: gradle-generated-gradle-jars-v2-2745217bed79d67c9856a7ed393e27bf
+2026-12-22T10:04:38.6857695Z Cache hit for: gradle-groovy-dsl-v2-e651d98333aa6523172a16b0c3855779
+2026-12-22T10:04:38.6873041Z Cache hit for: gradle-dependencies-v2-6308cc36174cc907e321a3f2cb2e47cb
+2026-12-22T10:04:38.6896528Z Cache hit for: gradle-instrumented-jars-v2-dc8d6690f4e1de9f5ae259b83b73507b
+2026-12-22T10:04:38.7302240Z Cache hit for: gradle-transforms-v2-4bb9284e353a0995f2cd00a58bcf6c62
+2026-12-22T10:04:38.7337044Z Cache hit for: gradle-kotlin-dsl-v2-a567d338dec6c4b405959e802ad63679
+2026-12-22T10:04:38.9457833Z Received 130787 of 130787 (100.0%), 0.6 MBs/sec
+2026-12-22T10:04:38.9459349Z Cache Size: ~0 MB (130787 B)
+2026-12-22T10:04:39.0847874Z Received 83011 of 83011 (100.0%), 0.4 MBs/sec
+2026-12-22T10:04:39.0871750Z Cache Size: ~0 MB (83011 B)
+2026-12-22T10:04:39.1542997Z Received 106790 of 106790 (100.0%), 0.4 MBs/sec
+2026-12-22T10:04:39.1544237Z Cache Size: ~0 MB (106790 B)
+2026-12-22T10:04:39.7690338Z Received 71303168 of 241795174 (29.5%), 66.8 MBs/sec
+2026-12-22T10:04:39.7692126Z [command]/usr/bin/tar -xf /home/runner/work/_temp/6e889d17-700d-45ea-be24-84da4189a053/cache.tzst -P -C /home/runner/work/OCA/OCA --use-compress-program unzstd
+2026-12-22T10:04:39.8700787Z Received 41943040 of 225311450 (18.6%), 37.9 MBs/sec
+2026-12-22T10:04:39.8709903Z Received 27126093 of 39709005 (68.3%), 25.6 MBs/sec
+2026-12-22T10:04:39.9129854Z Cache restored successfully
+2026-12-22T10:04:39.9231935Z Restored cache entry with key gradle-groovy-dsl-v2-e651d98333aa6523172a16b0c3855779 in 1334ms
+2026-12-22T10:04:40.1080934Z [command]/usr/bin/tar -xf /home/runner/work/_temp/a9b6c580-88ce-4a9f-acc0-3e285646537b/cache.tzst -P -C /home/runner/work/OCA/OCA --use-compress-program unzstd
+2026-12-22T10:04:40.1610650Z [command]/usr/bin/tar -xf /home/runner/work/_temp/633a7ce8-48d3-43db-bb96-f86c454c0f78/cache.tzst -P -C /home/runner/work/OCA/OCA --use-compress-program unzstd
+2026-12-22T10:04:40.2442367Z Cache restored successfully
+2026-12-22T10:04:40.2704319Z Cache restored successfully
+2026-12-22T10:04:40.2705822Z Restored cache entry with key gradle-instrumented-jars-v2-dc8d6690f4e1de9f5ae259b83b73507b in 1691ms
+2026-12-22T10:04:40.2708430Z Restored cache entry with key gradle-kotlin-dsl-v2-a567d338dec6c4b405959e802ad63679 in 1691ms
+2026-12-22T10:04:40.4191004Z Received 39709005 of 39709005 (100.0%), 24.3 MBs/sec
+2026-12-22T10:04:40.4206183Z Cache Size: ~38 MB (39709005 B)
+2026-12-22T10:04:40.7702591Z Received 167772160 of 241795174 (69.4%), 79.2 MBs/sec
+2026-12-22T10:04:40.8750487Z Received 155189248 of 225311450 (68.9%), 71.9 MBs/sec
+2026-12-22T10:04:41.1396979Z [command]/usr/bin/tar -xf /home/runner/work/_temp/3bd43819-7932-4746-9f48-8a98e2c40e26/cache.tzst -P -C /home/runner/work/OCA/OCA --use-compress-program unzstd
+2026-12-22T10:04:41.2690442Z Received 241795174 of 241795174 (100.0%), 91.5 MBs/sec
+2026-12-22T10:04:41.2705444Z Cache Size: ~231 MB (241795174 B)
+2026-12-22T10:04:41.3794430Z Received 225311450 of 225311450 (100.0%), 83.8 MBs/sec
+2026-12-22T10:04:41.3822864Z Cache Size: ~215 MB (225311450 B)
+2026-12-22T10:04:41.4101060Z [command]/usr/bin/tar -xf /home/runner/work/_temp/7b17bd7e-5acb-4cb6-9c47-51c6ddf96fe5/cache.tzst -P -C /home/runner/work/OCA/OCA --use-compress-program unzstd
+2026-12-22T10:04:41.4313190Z [command]/usr/bin/tar -xf /home/runner/work/_temp/8df810c2-7bae-41d6-96ff-5feab3aa901b/cache.tzst -P -C /home/runner/work/OCA/OCA --use-compress-program unzstd
+2026-12-22T10:04:41.9953557Z Cache restored successfully
+2026-12-22T10:04:41.9974421Z Restored cache entry with key gradle-generated-gradle-jars-v2-2745217bed79d67c9856a7ed393e27bf in 3419ms
+2026-12-22T10:04:43.1723562Z Cache restored successfully
+2026-12-22T10:04:43.4710048Z Restored cache entry with key gradle-dependencies-v2-6308cc36174cc907e321a3f2cb2e47cb in 4891ms
+2026-12-22T10:04:46.4609970Z Cache restored successfully
+2026-12-22T10:04:47.0713780Z Restored cache entry with key gradle-transforms-v2-4bb9284e353a0995f2cd00a58bcf6c62 in 8490ms
+2026-12-22T10:04:47.1690343Z ##[endgroup]
+2026-12-22T10:04:47.1741354Z ##[group]All Gradle Wrapper jars are valid
+2026-12-22T10:04:47.1760557Z 
+2026-12-22T10:04:47.1761347Z ##[endgroup]
+2026-12-22T10:04:47.2641117Z ##[group]Provision Gradle 8.10.2
+2026-12-22T10:04:54.3439789Z Cache hit for: gradle-8.10.2
+2026-12-22T10:04:55.0954504Z Received 136494016 of 136494016 (100.0%), 186.8 MBs/sec
+2026-12-22T10:04:55.0955777Z Cache Size: ~130 MB (136494016 B)
+2026-12-22T10:04:55.0989670Z [command]/usr/bin/tar -xf /home/runner/work/_temp/eda8735d-a755-40a2-985e-07fd2b9dba96/cache.tzst -P -C /home/runner/work/OCA/OCA --use-compress-program unzstd
+2026-12-22T10:04:55.2578301Z Cache restored successfully
+2026-12-22T10:04:55.5550851Z Restored Gradle distribution gradle-8.10.2 from cache to /home/runner/work/_temp/.gradle-actions/gradle-installations/downloads/gradle-8.10.2-bin.zip
+2026-12-22T10:04:55.5769453Z [command]/usr/bin/unzip -o -q /home/runner/work/_temp/.gradle-actions/gradle-installations/downloads/gradle-8.10.2-bin.zip
+2026-12-22T10:04:56.5282285Z Extracted Gradle 8.10.2 to /home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.10.2
+2026-12-22T10:04:56.5284125Z Provisioned Gradle executable /home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.10.2/bin/gradle
+2026-12-22T10:04:56.5285932Z ##[endgroup]

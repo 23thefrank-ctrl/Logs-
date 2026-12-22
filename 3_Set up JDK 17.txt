@@ -1,0 +1,33 @@
+﻿2026-12-22T10:04:37.1336769Z ##[group]Run actions/setup-java@v6
+2026-12-22T10:04:37.1338753Z with:
+2026-12-22T10:04:37.1340471Z   distribution: temurin
+2026-12-22T10:04:37.1342255Z   java-version: 17
+2026-12-22T10:04:37.1343864Z   java-package: jdk
+2026-12-22T10:04:37.1345578Z   check-latest: false
+2026-12-22T10:04:37.1347312Z   force-download: false
+2026-12-22T10:04:37.1349287Z   set-default: true
+2026-12-22T10:04:37.1350952Z   server-id: github
+2026-12-22T10:04:37.1352663Z   mvn-repositories-include-central: true
+2026-12-22T10:04:37.1354853Z   mvn-repositories-prioritize-central: true
+2026-12-22T10:04:37.1357006Z   overwrite-settings: true
+2026-12-22T10:04:37.1358767Z   cache-read-only: false
+2026-12-22T10:04:37.1360825Z   job-status: success
+2026-12-22T10:04:37.1374578Z   token: ***
+2026-12-22T10:04:37.1376525Z   show-download-progress: false
+2026-12-22T10:04:37.1378450Z   problem-matcher: false
+2026-12-22T10:04:37.1380301Z ##[endgroup]
+2026-12-22T10:04:37.2413760Z ##[group]Installed distributions
+2026-12-22T10:04:37.2495874Z Resolved Java 17.0.21+2 from tool-cache
+2026-12-22T10:04:37.2498733Z Setting Java 17.0.21+2 as the default
+2026-12-22T10:04:37.2505077Z 
+2026-12-22T10:04:37.2506162Z Java configuration:
+2026-12-22T10:04:37.2508380Z   Distribution: temurin
+2026-12-22T10:04:37.2510647Z   Version: 17.0.21+2
+2026-12-22T10:04:37.2512977Z   Path: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-22T10:04:37.2515082Z 
+2026-12-22T10:04:37.2517256Z ##[endgroup]
+2026-12-22T10:04:37.2536473Z Creating settings.xml with server-id: github
+2026-12-22T10:04:37.2543246Z Creating toolchains.xml for JDK version 17 from temurin
+2026-12-22T10:04:37.2546885Z Writing to /home/runner/.m2/settings.xml
+2026-12-22T10:04:37.2562783Z Writing to /home/runner/.m2/toolchains.xml
+2026-12-22T10:04:37.2572531Z Configured MAVEN_ARGS to include -ntp to suppress Maven transfer progress logs. Set 'show-download-progress: true' to keep the download progress output.

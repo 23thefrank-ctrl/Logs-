@@ -1,0 +1,32 @@
+﻿2026-12-22T10:06:13.8859540Z Post job cleanup.
+2026-12-22T10:06:14.0115083Z [command]/usr/bin/git version
+2026-12-22T10:06:14.0199865Z git version 2.56.1
+2026-12-22T10:06:14.0203434Z Temporarily overriding HOME='/home/runner/work/_temp/f61c3b46-e777-491c-9081-79b7535a0d33' before making global git config changes
+2026-12-22T10:06:14.0204483Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-22T10:06:14.0205285Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/OCA/OCA
+2026-12-22T10:06:14.0295869Z Removing SSH command configuration
+2026-12-22T10:06:14.0296778Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-22T10:06:14.0299277Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-22T10:06:14.0756972Z Removing HTTP extra header
+2026-12-22T10:06:14.0757927Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-22T10:06:14.0872039Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-22T10:06:14.1259822Z Removing includeIf entries pointing to credentials config files
+2026-12-22T10:06:14.1289995Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-22T10:06:14.1299650Z includeif.gitdir:/home/runner/work/OCA/OCA/.git.path
+2026-12-22T10:06:14.1309846Z includeif.gitdir:/home/runner/work/OCA/OCA/.git/worktrees/*.path
+2026-12-22T10:06:14.1311000Z includeif.gitdir:/github/workspace/.git.path
+2026-12-22T10:06:14.1312196Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-22T10:06:14.1315170Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/OCA/OCA/.git.path
+2026-12-22T10:06:14.1358713Z /home/runner/work/_temp/git-credentials-db412269-f987-4e76-b573-c6791c69df1e.config
+2026-12-22T10:06:14.1430457Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/OCA/OCA/.git.path /home/runner/work/_temp/git-credentials-db412269-f987-4e76-b573-c6791c69df1e.config
+2026-12-22T10:06:14.1505422Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/OCA/OCA/.git/worktrees/*.path
+2026-12-22T10:06:14.1551991Z /home/runner/work/_temp/git-credentials-db412269-f987-4e76-b573-c6791c69df1e.config
+2026-12-22T10:06:14.1557634Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/OCA/OCA/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-db412269-f987-4e76-b573-c6791c69df1e.config
+2026-12-22T10:06:14.1602548Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-22T10:06:14.1776134Z /github/runner_temp/git-credentials-db412269-f987-4e76-b573-c6791c69df1e.config
+2026-12-22T10:06:14.1862271Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-db412269-f987-4e76-b573-c6791c69df1e.config
+2026-12-22T10:06:14.2130761Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-22T10:06:14.2132242Z /github/runner_temp/git-credentials-db412269-f987-4e76-b573-c6791c69df1e.config
+2026-12-22T10:06:14.2135493Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-db412269-f987-4e76-b573-c6791c69df1e.config
+2026-12-22T10:06:14.2138790Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-22T10:06:14.2142734Z Removing credentials config '/home/runner/work/_temp/git-credentials-db412269-f987-4e76-b573-c6791c69df1e.config'
